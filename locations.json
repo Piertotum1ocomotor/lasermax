@@ -1,0 +1,2217 @@
+{
+  "cities": [
+    {
+      "slug": "ivanovo",
+      "name": "Иваново",
+      "location": "Иванове",
+      "address": "ул. Жарова, 3, 2-й этаж, «Григ-центр»",
+      "hours": "Ежедневно, 09:00–21:00",
+      "phone": "+79303551041",
+      "phoneLabel": "+7 (930) 355-10-41",
+      "telegram": "https://t.me/+79303551041",
+      "prices": {
+        "underarms": 1330,
+        "back": 4550,
+        "thighs": 3450,
+        "lower-legs": 3680,
+        "legs": 5690,
+        "arms": 3310,
+        "stomach": 2130,
+        "face": 3310
+      },
+      "packages": [
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini"
+          ],
+          "price": 3970
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "lower-legs"
+          ],
+          "price": 4550
+        },
+        {
+          "zoneIds": [
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 5930
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 6880
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs",
+            "thighs"
+          ],
+          "price": 9550
+        }
+      ],
+      "table": [
+        {
+          "label": "Подмышечные впадины",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Спина полностью",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Бикини классическое",
+          "values": [
+            1840
+          ]
+        },
+        {
+          "label": "Ягодицы",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Бикини глубокое",
+          "values": [
+            2940
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини",
+          "values": [
+            3970
+          ]
+        },
+        {
+          "label": "Бёдра",
+          "values": [
+            3450
+          ]
+        },
+        {
+          "label": "Подмышки + Голени",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Голени",
+          "values": [
+            3680
+          ]
+        },
+        {
+          "label": "Бикини + Голени",
+          "values": [
+            5930
+          ]
+        },
+        {
+          "label": "Руки до локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени",
+          "values": [
+            6880
+          ]
+        },
+        {
+          "label": "Руки выше локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени + Бёдра",
+          "values": [
+            9550
+          ]
+        },
+        {
+          "label": "Шея",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Ноги полностью",
+          "values": [
+            5690
+          ]
+        },
+        {
+          "label": "Бакенбарды",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Руки полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Живот полностью",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Лицо полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Грудь (декольте)",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Всё тело",
+          "values": [
+            11380
+          ]
+        },
+        {
+          "label": "Поясница",
+          "values": [
+            1330
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "file": "photos/ivanovo-studio-3.webp",
+          "alt": "Интерьер студии LaserMax, Иваново"
+        },
+        {
+          "file": "photos/ivanovo-studio-5.webp",
+          "alt": "Интерьер студии LaserMax, Иваново"
+        }
+      ],
+      "staff": [
+        {
+          "name": "Алёна",
+          "experience": "1,5 года",
+          "file": "photos/ivanovo-specialist-1.webp"
+        },
+        {
+          "name": "Анна",
+          "experience": "2 года",
+          "file": "photos/ivanovo-specialist-2.webp"
+        },
+        {
+          "name": "Марина",
+          "experience": "2 года",
+          "file": "photos/ivanovo-specialist-3.webp"
+        }
+      ]
+    },
+    {
+      "slug": "vologda",
+      "name": "Вологда",
+      "location": "Вологде",
+      "address": "ул. Сергея Орлова, 4, офис 106",
+      "hours": "Ежедневно, 09:00–21:00",
+      "phone": "+79303551042",
+      "phoneLabel": "+7 (930) 355-10-42",
+      "telegram": "https://t.me/+79303551042",
+      "prices": {
+        "underarms": 1330,
+        "back": 4550,
+        "thighs": 3450,
+        "lower-legs": 3680,
+        "legs": 5690,
+        "arms": 3310,
+        "stomach": 2130,
+        "face": 3310
+      },
+      "packages": [
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini"
+          ],
+          "price": 3970
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "lower-legs"
+          ],
+          "price": 4550
+        },
+        {
+          "zoneIds": [
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 5930
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 6880
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs",
+            "thighs"
+          ],
+          "price": 9550
+        }
+      ],
+      "table": [
+        {
+          "label": "Подмышечные впадины",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Спина полностью",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Бикини классическое",
+          "values": [
+            1840
+          ]
+        },
+        {
+          "label": "Ягодицы",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Бикини глубокое",
+          "values": [
+            2940
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини",
+          "values": [
+            3970
+          ]
+        },
+        {
+          "label": "Бёдра",
+          "values": [
+            3450
+          ]
+        },
+        {
+          "label": "Подмышки + Голени",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Голени",
+          "values": [
+            3680
+          ]
+        },
+        {
+          "label": "Бикини + Голени",
+          "values": [
+            5930
+          ]
+        },
+        {
+          "label": "Руки до локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени",
+          "values": [
+            6880
+          ]
+        },
+        {
+          "label": "Руки выше локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени + Бёдра",
+          "values": [
+            9550
+          ]
+        },
+        {
+          "label": "Шея",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Ноги полностью",
+          "values": [
+            5690
+          ]
+        },
+        {
+          "label": "Бакенбарды",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Руки полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Живот полностью",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Лицо полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Грудь (декольте)",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Всё тело",
+          "values": [
+            11380
+          ]
+        },
+        {
+          "label": "Поясница",
+          "values": [
+            1330
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "file": "photos/vologda-studio-1.webp",
+          "alt": "Интерьер студии LaserMax, Вологда"
+        },
+        {
+          "file": "photos/vologda-studio-3.webp",
+          "alt": "Интерьер студии LaserMax, Вологда"
+        },
+        {
+          "file": "photos/vologda-studio-5.webp",
+          "alt": "Интерьер студии LaserMax, Вологда"
+        }
+      ],
+      "staff": [
+        {
+          "name": "Анна",
+          "experience": "1,6 года",
+          "file": "photos/vologda-specialist-1.webp"
+        }
+      ]
+    },
+    {
+      "slug": "kostroma",
+      "name": "Кострома",
+      "location": "Костроме",
+      "address": "ул. Советская, 21а, корпус 1, 1-й этаж, кабинет 102",
+      "hours": "Ежедневно, 09:00–21:00",
+      "phone": "+79303551041",
+      "phoneLabel": "+7 (930) 355-10-41",
+      "telegram": "https://t.me/+79303551041",
+      "prices": {
+        "underarms": 1330,
+        "back": 4550,
+        "thighs": 3450,
+        "lower-legs": 3680,
+        "legs": 5690,
+        "arms": 3310,
+        "stomach": 2130,
+        "face": 3310
+      },
+      "packages": [
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini"
+          ],
+          "price": 3970
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "lower-legs"
+          ],
+          "price": 4550
+        },
+        {
+          "zoneIds": [
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 5930
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 6880
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs",
+            "thighs"
+          ],
+          "price": 9550
+        }
+      ],
+      "table": [
+        {
+          "label": "Подмышечные впадины",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Спина полностью",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Бикини классическое",
+          "values": [
+            1840
+          ]
+        },
+        {
+          "label": "Ягодицы",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Бикини глубокое",
+          "values": [
+            2940
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини",
+          "values": [
+            3970
+          ]
+        },
+        {
+          "label": "Бёдра",
+          "values": [
+            3450
+          ]
+        },
+        {
+          "label": "Подмышки + Голени",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Голени",
+          "values": [
+            3680
+          ]
+        },
+        {
+          "label": "Бикини + Голени",
+          "values": [
+            5930
+          ]
+        },
+        {
+          "label": "Руки до локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени",
+          "values": [
+            6880
+          ]
+        },
+        {
+          "label": "Руки выше локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени + Бёдра",
+          "values": [
+            9550
+          ]
+        },
+        {
+          "label": "Шея",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Ноги полностью",
+          "values": [
+            5690
+          ]
+        },
+        {
+          "label": "Бакенбарды",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Руки полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Живот полностью",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Лицо полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Грудь (декольте)",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Всё тело",
+          "values": [
+            11380
+          ]
+        },
+        {
+          "label": "Поясница",
+          "values": [
+            1330
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "file": "photos/kostroma-studio-1.webp",
+          "alt": "Интерьер студии LaserMax, Кострома"
+        },
+        {
+          "file": "photos/kostroma-studio-3.webp",
+          "alt": "Интерьер студии LaserMax, Кострома"
+        },
+        {
+          "file": "photos/kostroma-studio-5.webp",
+          "alt": "Интерьер студии LaserMax, Кострома"
+        }
+      ],
+      "staff": [
+        {
+          "name": "Елизавета",
+          "experience": "1,5 года",
+          "file": "photos/kostroma-specialist-1.webp"
+        },
+        {
+          "name": "Залина",
+          "experience": "1 год",
+          "file": "photos/kostroma-specialist-2.webp"
+        },
+        {
+          "name": "Кристина",
+          "experience": "1 год",
+          "file": "photos/kostroma-specialist-3.webp"
+        }
+      ]
+    },
+    {
+      "slug": "yaroslavl",
+      "name": "Ярославль",
+      "location": "Ярославле",
+      "address": "ул. Собинова, 54, кабинет 24, домофон 4, вход под вывеской Reef",
+      "hours": "Ежедневно, 09:00–21:00",
+      "phone": "+79303551042",
+      "phoneLabel": "+7 (930) 355-10-42",
+      "telegram": "https://t.me/+79303551042",
+      "prices": {
+        "underarms": 1330,
+        "back": 4550,
+        "thighs": 3450,
+        "lower-legs": 3680,
+        "legs": 5690,
+        "arms": 3310,
+        "stomach": 2130,
+        "face": 3310
+      },
+      "packages": [
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini"
+          ],
+          "price": 3970
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "lower-legs"
+          ],
+          "price": 4550
+        },
+        {
+          "zoneIds": [
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 5930
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 6880
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs",
+            "thighs"
+          ],
+          "price": 9550
+        }
+      ],
+      "table": [
+        {
+          "label": "Подмышечные впадины",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Спина полностью",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Бикини классическое",
+          "values": [
+            1840
+          ]
+        },
+        {
+          "label": "Ягодицы",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Бикини глубокое",
+          "values": [
+            2940
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини",
+          "values": [
+            3970
+          ]
+        },
+        {
+          "label": "Бёдра",
+          "values": [
+            3450
+          ]
+        },
+        {
+          "label": "Подмышки + Голени",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Голени",
+          "values": [
+            3680
+          ]
+        },
+        {
+          "label": "Бикини + Голени",
+          "values": [
+            5930
+          ]
+        },
+        {
+          "label": "Руки до локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени",
+          "values": [
+            6880
+          ]
+        },
+        {
+          "label": "Руки выше локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени + Бёдра",
+          "values": [
+            9550
+          ]
+        },
+        {
+          "label": "Шея",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Ноги полностью",
+          "values": [
+            5690
+          ]
+        },
+        {
+          "label": "Бакенбарды",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Руки полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Живот полностью",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Лицо полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Грудь (декольте)",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Всё тело",
+          "values": [
+            11380
+          ]
+        },
+        {
+          "label": "Поясница",
+          "values": [
+            1330
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "file": "photos/yaroslavl-studio-1.webp",
+          "alt": "Интерьер студии LaserMax, Ярославль"
+        },
+        {
+          "file": "photos/yaroslavl-studio-3.webp",
+          "alt": "Интерьер студии LaserMax, Ярославль"
+        },
+        {
+          "file": "photos/yaroslavl-studio-5.webp",
+          "alt": "Интерьер студии LaserMax, Ярославль"
+        }
+      ],
+      "staff": [
+        {
+          "name": "Анна",
+          "experience": "2 года",
+          "file": "photos/yaroslavl-specialist-1.webp"
+        },
+        {
+          "name": "Арина",
+          "experience": "2 года",
+          "file": "photos/yaroslavl-specialist-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "arhangelsk",
+      "name": "Архангельск",
+      "location": "Архангельске",
+      "address": "ул. Воскресенская, 16, помещение 28Н",
+      "hours": "Ежедневно, 09:00–21:00",
+      "phone": "+79303551042",
+      "phoneLabel": "+7 (930) 355-10-42",
+      "telegram": "https://t.me/+79303551042",
+      "prices": {
+        "underarms": 1330,
+        "back": 4550,
+        "thighs": 3450,
+        "lower-legs": 3680,
+        "legs": 5690,
+        "arms": 3310,
+        "stomach": 2130,
+        "face": 3310
+      },
+      "packages": [
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini"
+          ],
+          "price": 3970
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "lower-legs"
+          ],
+          "price": 4550
+        },
+        {
+          "zoneIds": [
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 5930
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 6880
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs",
+            "thighs"
+          ],
+          "price": 9550
+        }
+      ],
+      "table": [
+        {
+          "label": "Подмышечные впадины",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Спина полностью",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Бикини классическое",
+          "values": [
+            1840
+          ]
+        },
+        {
+          "label": "Ягодицы",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Бикини глубокое",
+          "values": [
+            2940
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини",
+          "values": [
+            3970
+          ]
+        },
+        {
+          "label": "Бёдра",
+          "values": [
+            3450
+          ]
+        },
+        {
+          "label": "Подмышки + Голени",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Голени",
+          "values": [
+            3680
+          ]
+        },
+        {
+          "label": "Бикини + Голени",
+          "values": [
+            5930
+          ]
+        },
+        {
+          "label": "Руки до локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени",
+          "values": [
+            6880
+          ]
+        },
+        {
+          "label": "Руки выше локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени + Бёдра",
+          "values": [
+            9550
+          ]
+        },
+        {
+          "label": "Шея",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Ноги полностью",
+          "values": [
+            5690
+          ]
+        },
+        {
+          "label": "Бакенбарды",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Руки полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Живот полностью",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Лицо полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Грудь (декольте)",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Всё тело",
+          "values": [
+            11380
+          ]
+        },
+        {
+          "label": "Поясница",
+          "values": [
+            1330
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "file": "photos/arhangelsk-studio-4.webp",
+          "alt": "Интерьер студии LaserMax, Архангельск"
+        },
+        {
+          "file": "photos/arhangelsk-studio-1.webp",
+          "alt": "Интерьер студии LaserMax, Архангельск"
+        },
+        {
+          "file": "photos/arhangelsk-studio-3.webp",
+          "alt": "Интерьер студии LaserMax, Архангельск"
+        }
+      ],
+      "staff": [
+        {
+          "name": "Карина",
+          "experience": "2 года",
+          "file": "photos/arhangelsk-specialist-1.webp"
+        },
+        {
+          "name": "Вероника",
+          "experience": "1,5 года",
+          "file": "photos/arhangelsk-specialist-2.webp"
+        },
+        {
+          "name": "Нина",
+          "experience": "3 года",
+          "file": "photos/arhangelsk-specialist-3.webp"
+        }
+      ]
+    },
+    {
+      "slug": "cherepovets",
+      "name": "Череповец",
+      "location": "Череповце",
+      "address": "Октябрьский проспект, 72а, вход со двора",
+      "hours": "Ежедневно, 09:00–21:00",
+      "phone": "+79303551042",
+      "phoneLabel": "+7 (930) 355-10-42",
+      "telegram": "https://t.me/+79303551042",
+      "prices": {
+        "underarms": 1330,
+        "back": 4550,
+        "thighs": 3450,
+        "lower-legs": 3680,
+        "legs": 5690,
+        "arms": 3310,
+        "stomach": 2130,
+        "face": 3310
+      },
+      "packages": [
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini"
+          ],
+          "price": 3970
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "lower-legs"
+          ],
+          "price": 4550
+        },
+        {
+          "zoneIds": [
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 5930
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 6880
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs",
+            "thighs"
+          ],
+          "price": 9550
+        }
+      ],
+      "table": [
+        {
+          "label": "Подмышечные впадины",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Спина полностью",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Бикини классическое",
+          "values": [
+            1840
+          ]
+        },
+        {
+          "label": "Ягодицы",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Бикини глубокое",
+          "values": [
+            2940
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини",
+          "values": [
+            3970
+          ]
+        },
+        {
+          "label": "Бёдра",
+          "values": [
+            3450
+          ]
+        },
+        {
+          "label": "Подмышки + Голени",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Голени",
+          "values": [
+            3680
+          ]
+        },
+        {
+          "label": "Бикини + Голени",
+          "values": [
+            5930
+          ]
+        },
+        {
+          "label": "Руки до локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени",
+          "values": [
+            6880
+          ]
+        },
+        {
+          "label": "Руки выше локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени + Бёдра",
+          "values": [
+            9550
+          ]
+        },
+        {
+          "label": "Шея",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Ноги полностью",
+          "values": [
+            5690
+          ]
+        },
+        {
+          "label": "Бакенбарды",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Руки полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Живот полностью",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Лицо полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Грудь (декольте)",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Всё тело",
+          "values": [
+            11380
+          ]
+        },
+        {
+          "label": "Поясница",
+          "values": [
+            1330
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "file": "photos/cherepovets-studio-3.webp",
+          "alt": "Интерьер студии LaserMax, Череповец"
+        },
+        {
+          "file": "photos/cherepovets-studio-5.webp",
+          "alt": "Интерьер студии LaserMax, Череповец"
+        }
+      ],
+      "staff": [
+        {
+          "name": "Валентина",
+          "experience": "1,5 года",
+          "file": "photos/cherepovets-specialist-1.webp"
+        }
+      ]
+    },
+    {
+      "slug": "rybinsk",
+      "name": "Рыбинск",
+      "location": "Рыбинске",
+      "address": "ул. Чкалова, 64, офис 113, ТЦ «Атриум»",
+      "hours": "Ежедневно, 09:00–21:00",
+      "phone": "+79303551041",
+      "phoneLabel": "+7 (930) 355-10-41",
+      "telegram": "https://t.me/+79303551041",
+      "prices": {
+        "underarms": 1330,
+        "back": 4550,
+        "thighs": 3450,
+        "lower-legs": 3680,
+        "legs": 5690,
+        "arms": 3310,
+        "stomach": 2130,
+        "face": 3310
+      },
+      "packages": [
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini"
+          ],
+          "price": 3970
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "lower-legs"
+          ],
+          "price": 4550
+        },
+        {
+          "zoneIds": [
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 5930
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 6880
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs",
+            "thighs"
+          ],
+          "price": 9550
+        }
+      ],
+      "table": [
+        {
+          "label": "Подмышечные впадины",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Спина полностью",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Бикини классическое",
+          "values": [
+            1840
+          ]
+        },
+        {
+          "label": "Ягодицы",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Бикини глубокое",
+          "values": [
+            2940
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини",
+          "values": [
+            3970
+          ]
+        },
+        {
+          "label": "Бёдра",
+          "values": [
+            3450
+          ]
+        },
+        {
+          "label": "Подмышки + Голени",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Голени",
+          "values": [
+            3680
+          ]
+        },
+        {
+          "label": "Бикини + Голени",
+          "values": [
+            5930
+          ]
+        },
+        {
+          "label": "Руки до локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени",
+          "values": [
+            6880
+          ]
+        },
+        {
+          "label": "Руки выше локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени + Бёдра",
+          "values": [
+            9550
+          ]
+        },
+        {
+          "label": "Шея",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Ноги полностью",
+          "values": [
+            5690
+          ]
+        },
+        {
+          "label": "Бакенбарды",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Руки полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Живот полностью",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Лицо полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Грудь (декольте)",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Всё тело",
+          "values": [
+            11380
+          ]
+        },
+        {
+          "label": "Поясница",
+          "values": [
+            1330
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "file": "photos/rybinsk-studio-1.webp",
+          "alt": "Интерьер студии LaserMax, Рыбинск"
+        },
+        {
+          "file": "photos/rybinsk-studio-3.webp",
+          "alt": "Интерьер студии LaserMax, Рыбинск"
+        },
+        {
+          "file": "photos/rybinsk-studio-5.webp",
+          "alt": "Интерьер студии LaserMax, Рыбинск"
+        }
+      ],
+      "staff": [
+        {
+          "name": "Анастасия",
+          "experience": "1,5 года",
+          "file": "photos/rybinsk-specialist-1.webp"
+        },
+        {
+          "name": "Варвара",
+          "experience": "1,5 года",
+          "file": "photos/rybinsk-specialist-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "petrozavodsk",
+      "name": "Петрозаводск",
+      "location": "Петрозаводске",
+      "address": "ул. Федосовой, 31",
+      "hours": "Ежедневно, 09:00–21:00",
+      "phone": "+79303551041",
+      "phoneLabel": "+7 (930) 355-10-41",
+      "telegram": "https://t.me/+79303551041",
+      "prices": {
+        "underarms": 1330,
+        "back": 4550,
+        "thighs": 3450,
+        "lower-legs": 3680,
+        "legs": 5690,
+        "arms": 3310,
+        "stomach": 2130,
+        "face": 3310
+      },
+      "packages": [
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini"
+          ],
+          "price": 3970
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "lower-legs"
+          ],
+          "price": 4550
+        },
+        {
+          "zoneIds": [
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 5930
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 6880
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs",
+            "thighs"
+          ],
+          "price": 9550
+        }
+      ],
+      "table": [
+        {
+          "label": "Подмышечные впадины",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Спина полностью",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Бикини классическое",
+          "values": [
+            1840
+          ]
+        },
+        {
+          "label": "Ягодицы",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Бикини глубокое",
+          "values": [
+            2940
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини",
+          "values": [
+            3970
+          ]
+        },
+        {
+          "label": "Бёдра",
+          "values": [
+            3450
+          ]
+        },
+        {
+          "label": "Подмышки + Голени",
+          "values": [
+            4550
+          ]
+        },
+        {
+          "label": "Голени",
+          "values": [
+            3680
+          ]
+        },
+        {
+          "label": "Бикини + Голени",
+          "values": [
+            5930
+          ]
+        },
+        {
+          "label": "Руки до локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени",
+          "values": [
+            6880
+          ]
+        },
+        {
+          "label": "Руки выше локтя",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Подмышки + Бикини + Голени + Бёдра",
+          "values": [
+            9550
+          ]
+        },
+        {
+          "label": "Шея",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Ноги полностью",
+          "values": [
+            5690
+          ]
+        },
+        {
+          "label": "Бакенбарды",
+          "values": [
+            1330
+          ]
+        },
+        {
+          "label": "Руки полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Живот полностью",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Лицо полностью",
+          "values": [
+            3310
+          ]
+        },
+        {
+          "label": "Грудь (декольте)",
+          "values": [
+            2130
+          ]
+        },
+        {
+          "label": "Всё тело",
+          "values": [
+            11380
+          ]
+        },
+        {
+          "label": "Поясница",
+          "values": [
+            1330
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "file": "photos/petrozavodsk-studio-1.webp",
+          "alt": "Интерьер студии LaserMax, Петрозаводск"
+        },
+        {
+          "file": "photos/petrozavodsk-studio-3.webp",
+          "alt": "Интерьер студии LaserMax, Петрозаводск"
+        },
+        {
+          "file": "photos/petrozavodsk-studio-5.webp",
+          "alt": "Интерьер студии LaserMax, Петрозаводск"
+        }
+      ],
+      "staff": [
+        {
+          "name": "Диана",
+          "experience": "1,5 года",
+          "file": "photos/petrozavodsk-specialist-1.webp"
+        },
+        {
+          "name": "Ульяна",
+          "experience": "2 года",
+          "file": "photos/petrozavodsk-specialist-2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "vladimir",
+      "name": "Владимир",
+      "location": "Владимире",
+      "address": "ул. Чайковского, 4, офис 12, ЖК «Жемчужина»",
+      "hours": "Ежедневно, 09:00–21:00",
+      "phone": "+79004800068",
+      "phoneLabel": "+7 (900) 480-00-68",
+      "telegram": null,
+      "prices": {
+        "thighs": 4350,
+        "underarms": 1450,
+        "stomach": 2350,
+        "back": 5000,
+        "upper-lip": 1080,
+        "legs": 6250,
+        "arms": 3650,
+        "face": 3650
+      },
+      "packages": [
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini"
+          ],
+          "price": 4350
+        },
+        {
+          "zoneIds": [
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 6550
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "lower-legs"
+          ],
+          "price": 5000
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs"
+          ],
+          "price": 7550
+        },
+        {
+          "zoneIds": [
+            "underarms",
+            "bikini",
+            "lower-legs",
+            "thighs"
+          ],
+          "price": 10500
+        }
+      ],
+      "table": [
+        {
+          "label": "Бёдра",
+          "values": [
+            4350,
+            3650,
+            3600,
+            3500
+          ]
+        },
+        {
+          "label": "Подмышечные впадины",
+          "values": [
+            1450,
+            1250,
+            1200,
+            1150
+          ]
+        },
+        {
+          "label": "Шея",
+          "values": [
+            1450,
+            1250,
+            1200,
+            1150
+          ]
+        },
+        {
+          "label": "Щёки",
+          "values": [
+            1450,
+            1250,
+            1200,
+            1150
+          ]
+        },
+        {
+          "label": "Живот полностью",
+          "values": [
+            2350,
+            2000,
+            1950,
+            1850
+          ]
+        },
+        {
+          "label": "Грудь (декольте)",
+          "values": [
+            2350,
+            2000,
+            1950,
+            1850
+          ]
+        },
+        {
+          "label": "Поясница",
+          "values": [
+            2350,
+            2000,
+            1950,
+            1850
+          ]
+        },
+        {
+          "label": "Спина полностью",
+          "values": [
+            5000,
+            4200,
+            4150,
+            4000
+          ]
+        },
+        {
+          "label": "Ягодицы",
+          "values": [
+            2350,
+            2000,
+            1950,
+            1850
+          ]
+        },
+        {
+          "label": "Руки выше локтя",
+          "values": [
+            2350,
+            2000,
+            1950,
+            1850
+          ]
+        },
+        {
+          "label": "Руки до локтя",
+          "values": [
+            2350,
+            2000,
+            1950,
+            1850
+          ]
+        },
+        {
+          "label": "Бикини классическое",
+          "values": [
+            2000,
+            1750,
+            1700,
+            1600
+          ]
+        },
+        {
+          "label": "Верхняя губа",
+          "values": [
+            1080,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Подбородок",
+          "values": [
+            1080,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Линия живота",
+          "values": [
+            1080,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Область вокруг сосков",
+          "values": [
+            1080,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Пальцы рук",
+          "values": [
+            1080,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Кисти рук",
+          "values": [
+            1080,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Межъягодичная впадина",
+          "values": [
+            1080,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Паховые складки",
+          "values": [
+            1080,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Пальцы ног",
+          "values": [
+            1080,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Стопы",
+          "values": [
+            1080,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Standart (подмышки + бикини)",
+          "values": [
+            4350,
+            3650,
+            3600,
+            3500
+          ]
+        },
+        {
+          "label": "Light (бикини + голени)",
+          "values": [
+            6550,
+            5550,
+            5400,
+            5200
+          ]
+        },
+        {
+          "label": "Medium (подмышки + голени)",
+          "values": [
+            5000,
+            4250,
+            4150,
+            4000
+          ]
+        },
+        {
+          "label": "Optima (подмышки + бикини + голени)",
+          "values": [
+            7550,
+            6500,
+            6350,
+            6200
+          ]
+        },
+        {
+          "label": "Maximum (подмышки + бикини + голени + бёдра)",
+          "values": [
+            10500,
+            8850,
+            8700,
+            8500
+          ]
+        },
+        {
+          "label": "Ноги полностью (бёдра + голени + пальцы ног)",
+          "values": [
+            6250,
+            5400,
+            5150,
+            5000
+          ]
+        },
+        {
+          "label": "Руки полностью (до и выше локтя)",
+          "values": [
+            3650,
+            3150,
+            3050,
+            2900
+          ]
+        },
+        {
+          "label": "Всё тело (руки и ноги полностью + бикини + подмышки)",
+          "values": [
+            12550,
+            10700,
+            10400,
+            10050
+          ]
+        },
+        {
+          "label": "Лицо полностью",
+          "values": [
+            3650,
+            3150,
+            3050,
+            2900
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "file": "photos/vladimir-studio-2.webp",
+          "alt": "Кабинет LaserMax во Владимире"
+        },
+        {
+          "file": "photos/vladimir-studio-1.webp",
+          "alt": "Зона ожидания LaserMax во Владимире"
+        },
+        {
+          "file": "photos/vladimir-studio-5.webp",
+          "alt": "Зона ожидания с диваном LaserMax во Владимире"
+        }
+      ],
+      "staff": [
+        {
+          "name": "Ксения",
+          "experience": "2 года",
+          "file": "photos/vladimir-specialist-1.webp"
+        }
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "id": "underarms",
+      "name": "Подмышки"
+    },
+    {
+      "id": "bikini",
+      "name": "Бикини"
+    },
+    {
+      "id": "lower-legs",
+      "name": "Голени"
+    },
+    {
+      "id": "thighs",
+      "name": "Бёдра"
+    },
+    {
+      "id": "legs",
+      "name": "Ноги полностью",
+      "includes": [
+        "lower-legs",
+        "thighs"
+      ]
+    },
+    {
+      "id": "arms",
+      "name": "Руки полностью"
+    },
+    {
+      "id": "upper-lip",
+      "name": "Верхняя губа"
+    },
+    {
+      "id": "stomach",
+      "name": "Живот полностью"
+    },
+    {
+      "id": "back",
+      "name": "Спина полностью"
+    },
+    {
+      "id": "face",
+      "name": "Лицо полностью"
+    }
+  ]
+}

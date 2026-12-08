@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://piertotum1ocomotor.github.io/lasermax/sitemap.xml

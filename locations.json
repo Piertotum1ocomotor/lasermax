@@ -225,7 +225,18 @@
           "experience": "2 года",
           "file": "photos/ivanovo-specialist-3.webp"
         }
-      ]
+      ],
+      "heroPhoto": {
+        "file": "photos/ivanovo-studio-3.webp",
+        "alt": "Интерьер студии LaserMax, Иваново"
+      },
+      "map": "https://yandex.ru/maps/?ol=biz&oid=197982956597",
+      "consultationFree": true,
+      "durations": {
+        "underarms": 10,
+        "bikini": 20,
+        "shins": 20
+      }
     },
     {
       "slug": "vologda",
@@ -446,7 +457,18 @@
           "experience": "1,6 года",
           "file": "photos/vologda-specialist-1.webp"
         }
-      ]
+      ],
+      "heroPhoto": {
+        "file": "photos/vologda-studio-5.webp",
+        "alt": "Интерьер студии LaserMax, Вологда"
+      },
+      "map": "https://yandex.ru/maps/?ol=biz&oid=79111730043",
+      "consultationFree": true,
+      "durations": {
+        "underarms": 10,
+        "bikini": 20,
+        "shins": 20
+      }
     },
     {
       "slug": "kostroma",
@@ -677,7 +699,18 @@
           "experience": "1 год",
           "file": "photos/kostroma-specialist-3.webp"
         }
-      ]
+      ],
+      "heroPhoto": {
+        "file": "photos/kostroma-studio-1.webp",
+        "alt": "Интерьер студии LaserMax, Кострома"
+      },
+      "map": "https://yandex.ru/maps/?ol=biz&oid=167169302040",
+      "consultationFree": true,
+      "durations": {
+        "underarms": 10,
+        "bikini": 20,
+        "shins": 20
+      }
     },
     {
       "slug": "yaroslavl",
@@ -903,7 +936,18 @@
           "experience": "2 года",
           "file": "photos/yaroslavl-specialist-2.webp"
         }
-      ]
+      ],
+      "heroPhoto": {
+        "file": "photos/yaroslavl-studio-1.webp",
+        "alt": "Интерьер студии LaserMax, Ярославль"
+      },
+      "map": "https://yandex.ru/maps/?ol=biz&oid=194969509492",
+      "consultationFree": true,
+      "durations": {
+        "underarms": 10,
+        "bikini": 20,
+        "shins": 20
+      }
     },
     {
       "slug": "arhangelsk",
@@ -1134,7 +1178,17 @@
           "experience": "3 года",
           "file": "photos/arhangelsk-specialist-3.webp"
         }
-      ]
+      ],
+      "heroPhoto": {
+        "file": "photos/arhangelsk-studio-4.webp",
+        "alt": "Интерьер студии LaserMax, Архангельск"
+      },
+      "consultationFree": true,
+      "durations": {
+        "underarms": 10,
+        "bikini": 20,
+        "shins": 20
+      }
     },
     {
       "slug": "cherepovets",
@@ -1351,7 +1405,17 @@
           "experience": "1,5 года",
           "file": "photos/cherepovets-specialist-1.webp"
         }
-      ]
+      ],
+      "heroPhoto": {
+        "file": "photos/cherepovets-specialist-1.webp",
+        "alt": "Валентина, специалист LaserMax в Череповце"
+      },
+      "consultationFree": true,
+      "durations": {
+        "underarms": 10,
+        "bikini": 20,
+        "shins": 20
+      }
     },
     {
       "slug": "rybinsk",
@@ -1577,7 +1641,17 @@
           "experience": "1,5 года",
           "file": "photos/rybinsk-specialist-2.webp"
         }
-      ]
+      ],
+      "heroPhoto": {
+        "file": "photos/rybinsk-studio-1.webp",
+        "alt": "Интерьер студии LaserMax, Рыбинск"
+      },
+      "consultationFree": true,
+      "durations": {
+        "underarms": 10,
+        "bikini": 20,
+        "shins": 20
+      }
     },
     {
       "slug": "petrozavodsk",
@@ -1803,7 +1877,17 @@
           "experience": "2 года",
           "file": "photos/petrozavodsk-specialist-2.webp"
         }
-      ]
+      ],
+      "heroPhoto": {
+        "file": "photos/petrozavodsk-studio-5.webp",
+        "alt": "Интерьер студии LaserMax, Петрозаводск"
+      },
+      "consultationFree": true,
+      "durations": {
+        "underarms": 10,
+        "bikini": 20,
+        "shins": 20
+      }
     },
     {
       "slug": "vladimir",
@@ -2165,7 +2249,12 @@
           "experience": "2 года",
           "file": "photos/vladimir-specialist-1.webp"
         }
-      ]
+      ],
+      "heroPhoto": {
+        "file": "photos/vladimir-studio-2.webp",
+        "alt": "Кабинет LaserMax во Владимире"
+      },
+      "map": "https://yandex.ru/maps/?ol=biz&oid=194979282964"
     }
   ],
   "zones": [

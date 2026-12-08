@@ -8,13 +8,14 @@
   <meta property="og:image" content="https://piertotum1ocomotor.github.io/lasermax/assets/studio-light.webp"><meta property="og:locale" content="ru_RU">
   <link rel="icon" href="/lasermax/assets/favicon-laser.svg" type="image/svg+xml">
   <link rel="preload" href="/lasermax/assets/golos-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/lasermax/assets/style.css?v=4"><script type="module" src="/lasermax/assets/app.js?v=4"></script>
+  <link rel="stylesheet" href="/lasermax/assets/style.css?v=5"><script type="module" src="/lasermax/assets/app.js?v=4"></script>
+  <script type="module" src="/lasermax/assets/network.js?v=5"></script>
   
   </head><body data-site-base="/lasermax/">
   <a class="skip-link" href="#main">Перейти к содержанию</a>
   <header class="site-header"><div class="container header-inner">
     <a class="brand laser-brand" href="/lasermax/" aria-label="LaserMax — главная">Laser<span>Max</span></a>
-    <nav id="site-nav" class="site-nav" aria-label="Основное меню"><a href="/lasermax/prices/">Цены</a><a href="/lasermax/first-visit/">Первый визит</a><a href="/lasermax/cities/">Студии</a><a href="/lasermax/journal/">Блог</a></nav>
+    <nav id="site-nav" class="site-nav" aria-label="Основное меню"><a href="/lasermax/#about">О сети</a><a href="/lasermax/cities/">Студии</a><a href="/lasermax/prices/">Цены</a><a href="/lasermax/first-visit/">Первый визит</a><a href="/lasermax/journal/">Блог</a></nav>
     <div class="header-actions">
       <a class="city-trigger" href="/lasermax/cities/" data-city-trigger><span data-current-city>Иваново</span><span class="chevron" aria-hidden="true"></span></a>
       <a class="button button--dark desktop-book" href="/lasermax/contacts/" data-book>Записаться</a>
@@ -24,27 +25,88 @@
   <main id="main" class="home">
   <section class="light-hero" aria-labelledby="hero-title">
     <img class="light-hero-photo" src="/lasermax/assets/studio-light.webp" srcset="/lasermax/assets/studio-light-sm.webp 920w, /lasermax/assets/studio-light.webp 1672w" sizes="(max-width: 430px) 200vw, (max-width: 850px) 125vw, 100vw" width="1672" height="941" fetchpriority="high" alt="Специалист готовит аппарат в кабинете при дневном свете">
-    <div class="container light-hero-content"><div class="light-hero-copy">
+    <div class="container light-hero-content"><div class="light-hero-copy network-hero-copy" data-enter>
       <p class="light-hero-offer">50% на первый сеанс</p>
-      <h1 id="hero-title">Лазерная<br> эпиляция</h1>
-      <p class="light-hero-lead">LaserMax в девяти городах. Выберите зоны и узнайте стоимость визита.</p>
-      <div class="hero-actions"><a class="button light-hero-action" href="#booking">Выбрать зоны</a><a class="light-hero-link" href="/lasermax/prices/">Смотреть прайс</a></div>
+      <h1 id="hero-title">Лазерная эпиляция <span class="network-hero-geography">в 9 городах</span></h1>
+      <p class="light-hero-lead">Выберите студию поблизости, познакомьтесь со специалистами и узнайте стоимость визита.</p>
+      <div class="hero-actions"><a class="button light-hero-action" href="#cities">Найти студию</a><a class="light-hero-link" href="#booking">Рассчитать визит</a></div>
     </div><p class="light-hero-caption">Иллюстрация студии</p></div>
   </section>
-  <section class="section price-section"><div class="container" id="booking" tabindex="-1">
+  <section class="section network-about" id="about"><div class="container about-layout">
+    <div class="about-copy" data-enter>
+      <h2>О LaserMax</h2>
+      <p class="about-lead">Сеть студий лазерной эпиляции в девяти городах России.</p>
+      <p>Первый визит начинается с разговора со специалистом. Вы обсудите зоны, подготовку, ощущения и особенности кожи и волос. Если вы уже проходили эпиляцию, расскажите о предыдущих сеансах, чтобы специалист мог лучше понять ваш опыт.</p>
+      <p>Можно начать с одной зоны, например с подмышек, или выбрать комплекс. На консультации специалист объяснит, каких ощущений и результатов ждать от курса. Цены за сеанс и за комплексы зависят от города.</p>
+      <a class="text-link" href="#cities">Выбрать студию</a>
+    </div>
+    <div class="about-media" data-enter>
+      <figure><img src="/lasermax/assets/photos/arhangelsk-studio-4.webp" alt="Кабинет LaserMax в Архангельске" loading="lazy" decoding="async"><figcaption>Кабинет в Архангельске</figcaption></figure>
+      <figure><img src="/lasermax/assets/photos/vladimir-studio-2.webp" alt="Кабинет LaserMax во Владимире" loading="lazy" decoding="async"><figcaption>Кабинет во Владимире</figcaption></figure>
+    </div>
+  </div></section><section class="section network-atlas" id="cities"><div class="container" data-atlas>
+    <div class="section-head section-heading--editorial" data-enter><div><h2>Найдите свою студию</h2><p>Выберите город, чтобы узнать адрес, часы работы и цены филиала.</p></div><a class="text-link" href="/lasermax/cities/">Все адреса</a></div>
+    <ul class="atlas-links" aria-label="Города LaserMax"><li><a href="/lasermax/cities/ivanovo/" data-atlas-link="ivanovo">Иваново</a></li><li><a href="/lasermax/cities/vologda/" data-atlas-link="vologda">Вологда</a></li><li><a href="/lasermax/cities/kostroma/" data-atlas-link="kostroma">Кострома</a></li><li><a href="/lasermax/cities/yaroslavl/" data-atlas-link="yaroslavl">Ярославль</a></li><li><a href="/lasermax/cities/arhangelsk/" data-atlas-link="arhangelsk">Архангельск</a></li><li><a href="/lasermax/cities/cherepovets/" data-atlas-link="cherepovets">Череповец</a></li><li><a href="/lasermax/cities/rybinsk/" data-atlas-link="rybinsk">Рыбинск</a></li><li><a href="/lasermax/cities/petrozavodsk/" data-atlas-link="petrozavodsk">Петрозаводск</a></li><li><a href="/lasermax/cities/vladimir/" data-atlas-link="vladimir">Владимир</a></li></ul>
+    <div class="atlas-panes"><article class="atlas-panel" data-atlas-panel="ivanovo">
+        <figure class="atlas-photo"><img src="/lasermax/assets/photos/ivanovo-studio-3.webp" alt="Интерьер студии LaserMax, Иваново" loading="lazy" decoding="async"></figure>
+        <div class="atlas-card"><h3>Иваново</h3><p>ул. Жарова, 3, 2-й этаж, «Григ-центр»</p><p>Ежедневно, 09:00–21:00</p>
+          <a class="button button--dark" href="/lasermax/cities/ivanovo/">Открыть студию</a>
+        </div>
+      </article><article class="atlas-panel" data-atlas-panel="vologda" hidden>
+        <figure class="atlas-photo"><img src="/lasermax/assets/photos/vologda-studio-5.webp" alt="Интерьер студии LaserMax, Вологда" loading="lazy" decoding="async"></figure>
+        <div class="atlas-card"><h3>Вологда</h3><p>ул. Сергея Орлова, 4, офис 106</p><p>Ежедневно, 09:00–21:00</p>
+          <a class="button button--dark" href="/lasermax/cities/vologda/">Открыть студию</a>
+        </div>
+      </article><article class="atlas-panel" data-atlas-panel="kostroma" hidden>
+        <figure class="atlas-photo"><img src="/lasermax/assets/photos/kostroma-studio-1.webp" alt="Интерьер студии LaserMax, Кострома" loading="lazy" decoding="async"></figure>
+        <div class="atlas-card"><h3>Кострома</h3><p>ул. Советская, 21а, корпус 1, 1-й этаж, кабинет 102</p><p>Ежедневно, 09:00–21:00</p>
+          <a class="button button--dark" href="/lasermax/cities/kostroma/">Открыть студию</a>
+        </div>
+      </article><article class="atlas-panel" data-atlas-panel="yaroslavl" hidden>
+        <figure class="atlas-photo"><img src="/lasermax/assets/photos/yaroslavl-studio-1.webp" alt="Интерьер студии LaserMax, Ярославль" loading="lazy" decoding="async"></figure>
+        <div class="atlas-card"><h3>Ярославль</h3><p>ул. Собинова, 54, кабинет 24, домофон 4, вход под вывеской Reef</p><p>Ежедневно, 09:00–21:00</p>
+          <a class="button button--dark" href="/lasermax/cities/yaroslavl/">Открыть студию</a>
+        </div>
+      </article><article class="atlas-panel" data-atlas-panel="arhangelsk" hidden>
+        <figure class="atlas-photo"><img src="/lasermax/assets/photos/arhangelsk-studio-4.webp" alt="Интерьер студии LaserMax, Архангельск" loading="lazy" decoding="async"></figure>
+        <div class="atlas-card"><h3>Архангельск</h3><p>ул. Воскресенская, 16, помещение 28Н</p><p>Ежедневно, 09:00–21:00</p>
+          <a class="button button--dark" href="/lasermax/cities/arhangelsk/">Открыть студию</a>
+        </div>
+      </article><article class="atlas-panel" data-atlas-panel="cherepovets" hidden>
+        <figure class="atlas-photo"><img src="/lasermax/assets/photos/cherepovets-specialist-1.webp" alt="Валентина, специалист LaserMax в Череповце" loading="lazy" decoding="async"></figure>
+        <div class="atlas-card"><h3>Череповец</h3><p>Октябрьский проспект, 72а, вход со двора</p><p>Ежедневно, 09:00–21:00</p>
+          <a class="button button--dark" href="/lasermax/cities/cherepovets/">Открыть студию</a>
+        </div>
+      </article><article class="atlas-panel" data-atlas-panel="rybinsk" hidden>
+        <figure class="atlas-photo"><img src="/lasermax/assets/photos/rybinsk-studio-1.webp" alt="Интерьер студии LaserMax, Рыбинск" loading="lazy" decoding="async"></figure>
+        <div class="atlas-card"><h3>Рыбинск</h3><p>ул. Чкалова, 64, офис 113, ТЦ «Атриум»</p><p>Ежедневно, 09:00–21:00</p>
+          <a class="button button--dark" href="/lasermax/cities/rybinsk/">Открыть студию</a>
+        </div>
+      </article><article class="atlas-panel" data-atlas-panel="petrozavodsk" hidden>
+        <figure class="atlas-photo"><img src="/lasermax/assets/photos/petrozavodsk-studio-5.webp" alt="Интерьер студии LaserMax, Петрозаводск" loading="lazy" decoding="async"></figure>
+        <div class="atlas-card"><h3>Петрозаводск</h3><p>ул. Федосовой, 31</p><p>Ежедневно, 09:00–21:00</p>
+          <a class="button button--dark" href="/lasermax/cities/petrozavodsk/">Открыть студию</a>
+        </div>
+      </article><article class="atlas-panel" data-atlas-panel="vladimir" hidden>
+        <figure class="atlas-photo"><img src="/lasermax/assets/photos/vladimir-studio-2.webp" alt="Кабинет LaserMax во Владимире" loading="lazy" decoding="async"></figure>
+        <div class="atlas-card"><h3>Владимир</h3><p>ул. Чайковского, 4, офис 12, ЖК «Жемчужина»</p><p>Ежедневно, 09:00–21:00</p>
+          <a class="button button--dark" href="/lasermax/cities/vladimir/">Открыть студию</a>
+        </div>
+      </article></div>
+  </div></section><section class="section network-offer" id="first-offer"><div class="container offer-layout">
+    <div class="offer-copy" data-enter><h2><span>−50%</span> на первый сеанс</h2><p>Выберите филиал и уточните у администратора, действует ли скидка на нужную зону или комплекс.</p></div>
+    <div class="offer-terms"><h3>Стоимость до визита</h3><p>В квизе отображается обычная цена по прайсу вашего города. Администратор подтвердит итоговую сумму с учётом акции и предложит удобное время.</p><a class="button button--dark" href="#booking">Рассчитать визит</a></div>
+  </div></section><section class="section visit-section network-steps" id="first-visit"><div class="container">
+    <div class="section-head section-heading--editorial" data-enter><div><h2>Как проходит визит</h2></div><a class="text-link" href="/lasermax/first-visit/">Подробнее о подготовке</a></div>
+    <ol class="editorial-steps"><li data-enter><h3>Познакомимся и обсудим кожу</h3><p>Расскажите, какую зону хотите обработать, был ли недавний загар и какие препараты принимаете. На консультации обсудите возможные реакции кожи и ожидаемый результат.</p></li><li data-enter><h3>Согласуем ощущения и темп</h3><p>На процедуре нужны защитные очки. Попросите заранее показать, как подать сигнал, если понадобится пауза.</p></li><li data-enter><h3>Разберём уход после визита</h3><p>Уточните, как защищать обработанную зону, когда ждать изменений и с какими реакциями кожи обращаться за помощью.</p></li></ol>
+  </div></section><section class="section price-section"><div class="container" id="booking" tabindex="-1">
     <div class="section-head"><div><h2>Рассчитайте стоимость визита</h2></div></div>
     <div class="visit-quiz" data-visit-quiz hidden>
       <form class="quiz-main" aria-label="Расчёт визита"><nav class="quiz-progress" aria-label="Шаги подбора"></nav><div data-quiz-panel></div></form>
       <aside class="quiz-aside" aria-label="Детали визита"><div class="quiz-aside-content" data-quiz-aside></div></aside>
     </div>
     <noscript><p><a href="/lasermax/prices/">Посмотреть прайс</a> · <a href="/lasermax/contacts/">Связаться со студией</a></p></noscript>
-  </div></section><section class="section cities-section" id="cities"><div class="container"><div class="section-head"><div><h2>Девять городов</h2></div><a class="text-link" href="/lasermax/cities/">Все студии</a></div><div class="cities-grid"><a class="city-card" href="/lasermax/cities/ivanovo/" data-city-link="ivanovo"><span>Иваново<small>ул. Жарова, 3, 2-й этаж, «Григ-центр»</small></span></a><a class="city-card" href="/lasermax/cities/vologda/" data-city-link="vologda"><span>Вологда<small>ул. Сергея Орлова, 4, офис 106</small></span></a><a class="city-card" href="/lasermax/cities/kostroma/" data-city-link="kostroma"><span>Кострома<small>ул. Советская, 21а, корпус 1, 1-й этаж, кабинет 102</small></span></a><a class="city-card" href="/lasermax/cities/yaroslavl/" data-city-link="yaroslavl"><span>Ярославль<small>ул. Собинова, 54, кабинет 24, домофон 4, вход под вывеской Reef</small></span></a><a class="city-card" href="/lasermax/cities/arhangelsk/" data-city-link="arhangelsk"><span>Архангельск<small>ул. Воскресенская, 16, помещение 28Н</small></span></a><a class="city-card" href="/lasermax/cities/cherepovets/" data-city-link="cherepovets"><span>Череповец<small>Октябрьский проспект, 72а, вход со двора</small></span></a><a class="city-card" href="/lasermax/cities/rybinsk/" data-city-link="rybinsk"><span>Рыбинск<small>ул. Чкалова, 64, офис 113, ТЦ «Атриум»</small></span></a><a class="city-card" href="/lasermax/cities/petrozavodsk/" data-city-link="petrozavodsk"><span>Петрозаводск<small>ул. Федосовой, 31</small></span></a><a class="city-card" href="/lasermax/cities/vladimir/" data-city-link="vladimir"><span>Владимир<small>ул. Чайковского, 4, офис 12, ЖК «Жемчужина»</small></span></a></div></div></section><section class="section visit-section" id="first-visit"><div class="container split-editorial">
-    <img src="/lasermax/assets/photos/arhangelsk-studio-4.webp" alt="Кабинет LaserMax в Архангельске" loading="lazy" decoding="async">
-    <div class="visit-copy"><h2>Как проходит первый визит</h2>
-      <ol class="visit-steps"><li><div><h3>Познакомимся и обсудим кожу</h3><p>Расскажите, какую зону хотите обработать, был ли недавний загар и какие препараты принимаете. На консультации обсудите возможные реакции кожи и ожидаемый результат.</p></div></li><li><div><h3>Согласуем ощущения и темп</h3><p>На процедуре нужны защитные очки. Попросите заранее показать, как подать сигнал, если понадобится пауза.</p></div></li><li><div><h3>Разберём уход после визита</h3><p>Уточните, как защищать обработанную зону, когда ждать изменений и с какими реакциями кожи обращаться за помощью.</p></div></li></ol>
-      <a class="text-link" href="/lasermax/first-visit/">Подробнее о подготовке</a>
-    </div>
-  </div></section><section class="section faq-section" id="faq"><div class="container"><div class="section-head"><div><h2>Частые вопросы</h2></div></div>
+  </div></section><section class="section faq-section" id="faq"><div class="container"><div class="section-head section-heading--editorial" data-enter><div><h2>Частые вопросы</h2></div></div>
     <div class="faq-list"><details><summary>Как уточнить скидку на первый визит?</summary><p>Для первой процедуры действует предложение со скидкой 50%. Перед записью администратор уточнит, на какие зоны и комплексы оно распространяется.</p></details><details><summary>Лазерная эпиляция — это больно?</summary><p>Ощущения зависят от зоны и чувствительности кожи. Импульс может ощущаться как короткое покалывание, тепло или щелчок резинки. Заранее обсудите со специалистом охлаждение, а во время процедуры сразу сообщите, если нужно остановиться.</p></details><details><summary>Сколько процедур понадобится?</summary><p>Обычно нужен курс из нескольких сеансов. На его длительность влияют зона, цвет и толщина волос, реакция кожи и другие особенности. План курса обсуждают на консультации и уточняют по мере процедур.</p></details><details><summary>Можно начать с одной зоны?</summary><p>Да. В разделе подбора первого визита выберите подходящую зону и посмотрите стоимость одной процедуры. На консультации можно обсудить ощущения, подготовку и подходит ли вам процедура.</p></details><details><summary>Что делать, если я недавно загорала?</summary><p>Сообщите об этом заранее, включая солярий и автозагар. Специалист оценит кожу и подскажет, стоит ли перенести процедуру. Защищайте зону от солнца и ориентируйтесь на индивидуальные рекомендации.</p></details><details><summary>Подойдёт ли лазер моему типу кожи и волос?</summary><p>Разные оттенки кожи требуют разных настроек и опыта специалиста. Седые, очень светлые и рыжие волосы обычно отвечают на лазер слабее. Точнее оценить результат и риски можно на очной консультации.</p></details><details><summary>Как быть, если я принимаю лекарства?</summary><p>Расскажите специалисту о препаратах, включая средства без рецепта, и о реакциях кожи. Он оценит, можно ли провести процедуру сейчас. Схему назначенного лечения обсуждайте с врачом, который её ведёт.</p></details></div>
   </div></section><section class="section journal-section" id="journal"><div class="container"><div class="section-head"><div><h2>Блог LaserMax</h2></div><a class="text-link" href="/lasermax/journal/">Все статьи</a></div><div class="grid article-grid"><a class="article-card" href="/lasermax/journal/podgotovka-k-lazernoy-epilyatsii/">
     <img src="/lasermax/assets/photos/arhangelsk-studio-4.webp" alt="" loading="lazy" decoding="async">
@@ -62,7 +124,7 @@
   <footer class="site-footer"><div class="container footer-inner">
     <div class="footer-top">
       <div><a class="brand laser-brand" href="/lasermax/" aria-label="LaserMax — главная">Laser<span>Max</span></a><p>Студии лазерной эпиляции</p></div>
-      <nav aria-label="Навигация в подвале"><a href="/lasermax/prices/">Цены</a><a href="/lasermax/first-visit/">Первый визит</a><a href="/lasermax/cities/">Студии</a><a href="/lasermax/journal/">Блог</a><a href="/lasermax/contacts/">Контакты</a><a href="/lasermax/vakansii/">Вакансии</a><a href="/lasermax/franchise/">Франшиза</a></nav>
+      <nav aria-label="Навигация в подвале"><a href="/lasermax/#about">О сети</a><a href="/lasermax/cities/">Студии</a><a href="/lasermax/prices/">Цены</a><a href="/lasermax/first-visit/">Первый визит</a><a href="/lasermax/journal/">Блог</a><a href="/lasermax/contacts/">Контакты</a><a href="/lasermax/vakansii/">Вакансии</a><a href="/lasermax/franchise/">Франшиза</a></nav>
       <div><a class="button button--light" href="/lasermax/contacts/" data-book>Записаться</a></div>
     </div>
     <div class="footer-bottom"><span>LaserMax © 2026</span><p>Имеются противопоказания. Нужна консультация специалиста.</p></div>

@@ -9,7 +9,7 @@ const base = '/lasermax/';
 const origin = 'https://piertotum1ocomotor.github.io';
 const display = new Intl.NumberFormat('ru-RU');
 const firstCity = cities[0];
-const navigation = [['prices/', 'Цены'], ['first-visit/', 'Первый визит'], ['cities/', 'Студии'], ['journal/', 'Блог']];
+const navigation = [['#about', 'О сети'], ['cities/', 'Студии'], ['prices/', 'Цены'], ['first-visit/', 'Первый визит'], ['journal/', 'Блог']];
 const routes = [];
 const selectedPhotos = {
   'podgotovka-k-lazernoy-epilyatsii': 'photos/arhangelsk-studio-4.webp',
@@ -19,6 +19,7 @@ const selectedPhotos = {
 const esc = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const url = path => `${base}${path}`;
 const cityPath = city => `cities/${city.slug}/`;
+const inCity = city => `${city.slug === 'vladimir' ? 'во' : 'в'} ${city.location}`;
 const articlePath = article => `journal/${article.slug}/`;
 const imageURL = name => url(`assets/${name}`);
 const rubles = n => n == null ? '—' : `${display.format(n)} ₽`;
@@ -97,7 +98,8 @@ function layout({ path, title, description, content, city, kind = '', photo = 's
   <meta property="og:image" content="${origin}${imageURL(photo)}"><meta property="og:locale" content="ru_RU">
   <link rel="icon" href="${imageURL('favicon-laser.svg')}" type="image/svg+xml">
   <link rel="preload" href="${imageURL('golos-cyrillic.woff2')}" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="${imageURL('style.css')}?v=4"><script type="module" src="${imageURL('app.js')}?v=4"></script>
+  <link rel="stylesheet" href="${imageURL('style.css')}?v=5"><script type="module" src="${imageURL('app.js')}?v=4"></script>
+  <script type="module" src="${imageURL('network.js')}?v=5"></script>
   ${schema ? `<script type="application/ld+json">${JSON.stringify(schema).replaceAll('<', '\\u003c')}</script>` : ''}
   </head><body data-site-base="${base}"${city ? ` data-page-city="${city.slug}"` : ''}>
   ${header(path, city ?? firstCity)}
@@ -135,33 +137,114 @@ function cityGrid() {
   return `<div class="cities-grid">${cities.map(city => `<a class="city-card" href="${url(cityPath(city))}" data-city-link="${city.slug}"><span>${city.name}<small>${esc(city.address)}</small></span></a>`).join('')}</div>`;
 }
 
-function citySection() {
-  return `<section class="section cities-section" id="cities"><div class="container">${head('Девять городов', '', link('cities/', 'Все студии', 'text-link'))}${cityGrid()}</div></section>`;
+function editorialHead(title, lead = '', aside = '') {
+  return `<div class="section-head section-heading--editorial" data-enter><div><h2>${esc(title)}</h2>${lead ? `<p>${esc(lead)}</p>` : ''}</div>${aside}</div>`;
 }
 
-function prices(city, id = 'price-list') {
-  const subs = city.slug === 'vladimir';
-  return `<section class="section rate-section" id="${id}"><div class="container">
-    ${head(`Цены в ${city.location}`, subs ? 'Стоимость одного сеанса. В таблице также указаны цены за сеанс в абонементе.' : 'Стоимость одной процедуры в рублях.')}
-    <div class="rate-scroll" tabindex="0" role="region" aria-label="Таблица цен: ${city.name}"><table class="rate-table">
-      <thead><tr><th scope="col">Зона или комплекс</th><th scope="col">1 сеанс</th>${subs ? '<th scope="col">8 сеансов</th><th scope="col">10 сеансов</th><th scope="col">12 сеансов</th>' : ''}</tr></thead>
-      <tbody>${city.table.map(row => `<tr><th scope="row">${esc(row.label)}</th>${row.values.map(value => `<td>${rubles(value)}</td>`).join('')}</tr>`).join('')}</tbody>
-    </table></div>
+function networkAbout() {
+  return `<section class="section network-about" id="about"><div class="container about-layout">
+    <div class="about-copy" data-enter>
+      <h2>О LaserMax</h2>
+      <p class="about-lead">Сеть студий лазерной эпиляции в девяти городах России.</p>
+      <p>Первый визит начинается с разговора со специалистом. Вы обсудите зоны, подготовку, ощущения и особенности кожи и волос. Если вы уже проходили эпиляцию, расскажите о предыдущих сеансах, чтобы специалист мог лучше понять ваш опыт.</p>
+      <p>Можно начать с одной зоны, например с подмышек, или выбрать комплекс. На консультации специалист объяснит, каких ощущений и результатов ждать от курса. Цены за сеанс и за комплексы зависят от города.</p>
+      <a class="text-link" href="#cities">Выбрать студию</a>
+    </div>
+    <div class="about-media" data-enter>
+      <figure>${img('photos/arhangelsk-studio-4.webp', 'Кабинет LaserMax в Архангельске')}<figcaption>Кабинет в Архангельске</figcaption></figure>
+      <figure>${img('photos/vladimir-studio-2.webp', 'Кабинет LaserMax во Владимире')}<figcaption>Кабинет во Владимире</figcaption></figure>
+    </div>
   </div></section>`;
+}
+
+function atlas() {
+  return `<section class="section network-atlas" id="cities"><div class="container" data-atlas>
+    ${editorialHead('Найдите свою студию', 'Выберите город, чтобы узнать адрес, часы работы и цены филиала.', link('cities/', 'Все адреса', 'text-link'))}
+    <ul class="atlas-links" aria-label="Города LaserMax">${cities.map(city => `<li><a href="${url(cityPath(city))}" data-atlas-link="${esc(city.slug)}">${esc(city.name)}</a></li>`).join('')}</ul>
+    <div class="atlas-panes">${cities.map((city, index) => {
+      const photo = city.heroPhoto ?? city.gallery[0];
+      return `<article class="atlas-panel" data-atlas-panel="${esc(city.slug)}"${index ? ' hidden' : ''}>
+        <figure class="atlas-photo">${img(photo.file, photo.alt)}</figure>
+        <div class="atlas-card"><h3>${esc(city.name)}</h3><p>${esc(city.address)}</p><p>${esc(city.hours)}</p>
+          ${link(cityPath(city), 'Открыть студию', 'button button--dark')}
+        </div>
+      </article>`;
+    }).join('')}</div>
+  </div></section>`;
+}
+
+function firstOffer() {
+  return `<section class="section network-offer" id="first-offer"><div class="container offer-layout">
+    <div class="offer-copy" data-enter><h2><span>−50%</span> на первый сеанс</h2><p>Выберите филиал и уточните у администратора, действует ли скидка на нужную зону или комплекс.</p></div>
+    <div class="offer-terms"><h3>Стоимость до визита</h3><p>В квизе отображается обычная цена по прайсу вашего города. Администратор подтвердит итоговую сумму с учётом акции и предложит удобное время.</p><a class="button button--dark" href="#booking">Рассчитать визит</a></div>
+  </div></section>`;
+}
+
+function firstVisit() {
+  return `<section class="section visit-section network-steps" id="first-visit"><div class="container">
+    ${editorialHead('Как проходит визит', '', link('first-visit/', 'Подробнее о подготовке', 'text-link'))}
+    <ol class="editorial-steps">${steps.map(x => `<li data-enter><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></li>`).join('')}</ol>
+  </div></section>`;
+}
+
+function branchHero(city, title) {
+  const photo = city.heroPhoto ?? city.gallery[0];
+  return `<section class="branch-hero" aria-labelledby="branch-title"><div class="container branch-hero-grid">
+    <div class="branch-hero-copy" data-enter>
+      <nav class="breadcrumb" aria-label="Хлебные крошки"><ol><li>${link('', 'Главная')}</li><li>${link('cities/', 'Студии')}</li><li aria-current="page">${esc(city.name)}</li></ol></nav>
+      <h1 id="branch-title">${esc(title)}</h1>
+      <dl class="branch-facts">
+        <div><dt>Адрес студии</dt><dd>${esc(city.address)}</dd></div>
+        <div><dt>График</dt><dd>${esc(city.hours)}</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:${esc(city.phone)}">${esc(city.phoneLabel)}</a></dd></div>
+      </dl>
+      <div class="hero-actions"><a class="button button--dark" href="#booking">Рассчитать визит</a><a class="button button--light" href="#price-list">Смотреть цены</a></div>
+      <p class="branch-first-offer"><strong>−50% на первый сеанс.</strong> Условия уточнит администратор.</p>
+    </div>
+    <figure class="branch-hero-media" data-enter><img src="${imageURL(photo.file)}" alt="${esc(photo.alt)}" fetchpriority="high" decoding="async"><figcaption>LaserMax ${esc(inCity(city))}</figcaption></figure>
+  </div></section>
+  <nav class="branch-nav" aria-label="Разделы филиала"><div class="container"><ul>
+    <li><a href="#studio">Студия</a></li><li><a href="#price-list">Прайс</a></li><li><a href="#team">Специалисты</a></li><li><a href="#booking">Расчёт визита</a></li><li><a href="#contacts">Как добраться</a></li>
+  </ul></div></nav>`;
 }
 
 function studio(city) {
   return `<section class="section studio-section" id="studio"><div class="container">
-    ${head('Студия и контакты')}
-    <div class="studio-contact"><div><p class="studio-address">${esc(city.address)}</p><p>${city.hours}</p><p><a href="tel:${city.phone}">${city.phoneLabel}</a></p></div>
-    <div>${contactLinks(city)}<a class="text-link" href="https://yandex.ru/maps/?text=${encodeURIComponent(`LaserMax, ${city.name}, ${city.address}`)}" rel="noopener">Маршрут на Яндекс Картах</a></div></div>
-    <div class="studio-gallery">${city.gallery.map(photo => img(photo.file, photo.alt)).join('')}</div>
+    ${editorialHead('Внутри студии', `Фотографии LaserMax ${inCity(city)}.`)}
+    <div class="branch-gallery" data-gallery aria-label="Фотографии студии">
+      <div class="gallery-stage">${city.gallery.map((photo, index) => `<figure class="gallery-slide" data-gallery-frame="${index}">${img(photo.file, photo.alt)}</figure>`).join('')}</div>
+      <div class="gallery-controls" hidden>${city.gallery.map((photo, index) => `<button type="button" class="gallery-thumb" data-gallery-button="${index}" aria-label="Фото ${index + 1}" aria-pressed="${index === 0}">${img(photo.file)}</button>`).join('')}</div>
+    </div>
+  </div></section>`;
+}
+
+function prices(city) {
+  const subscriptions = city.slug === 'vladimir';
+  const featured = [
+    ['Подмышки', /^Подмышечные впадины$/iu, 'underarms'],
+    ['Классическое бикини', /^Бикини классическое$/iu, 'bikini'],
+    ['Подмышки и бикини', /подмышки\s*\+\s*бикини[)\s]*$/iu],
+    ['Ноги полностью', /^Ноги полностью(?:\s|$)/iu],
+  ].map(([label, test, durationKey]) => {
+    const row = city.table.find(item => test.test(item.label));
+    const duration = durationKey && city.durations?.[durationKey];
+    return row ? `<li><span>${esc(label)}${duration ? `<small class="price-duration">Около ${duration} мин</small>` : ''}</span><strong>${rubles(row.values[0])}</strong></li>` : '';
+  }).join('');
+  return `<section class="section rate-section branch-prices" id="price-list"><div class="container">
+    ${editorialHead(`Цены ${inCity(city)}`, subscriptions ? 'В примерах указана цена за один сеанс. Тарифы абонементов есть в полном прайсе.' : 'Цены за один сеанс по прайсу студии, без учёта акции.')}
+    <ul class="price-highlights">${featured}</ul>
+    <details class="branch-rate-details"><summary>Весь прайс филиала</summary>
+      <div class="rate-scroll" tabindex="0" role="region" aria-label="Таблица цен: ${esc(city.name)}"><table class="rate-table">
+        <thead><tr><th scope="col">Зона или комплекс</th><th scope="col">1 сеанс</th>${subscriptions ? '<th scope="col">8 сеансов</th><th scope="col">10 сеансов</th><th scope="col">12 сеансов</th>' : ''}</tr></thead>
+        <tbody>${city.table.map(row => `<tr><th scope="row">${esc(row.label)}</th>${row.values.map(value => `<td>${rubles(value)}</td>`).join('')}</tr>`).join('')}</tbody>
+      </table></div>
+    </details>
   </div></section>`;
 }
 
 function team(city) {
-  return `<section class="section team-section"><div class="container">
-    ${head('Специалисты')}
+  return `<section class="section team-section branch-team" id="team"><div class="container">
+    ${editorialHead(`Специалисты ${inCity(city)}`)}
     <div class="team-grid">${city.staff.map(person => `<article class="team-person">
       ${img(person.file, `${person.name}, LaserMax, ${city.name}`)}
       <h3>${esc(person.name)}</h3>${person.experience ? `<p>Опыт работы: ${esc(person.experience)}</p>` : ''}
@@ -169,12 +252,14 @@ function team(city) {
   </div></section>`;
 }
 
-function firstVisit() {
-  return `<section class="section visit-section" id="first-visit"><div class="container split-editorial">
-    ${img('photos/arhangelsk-studio-4.webp', 'Кабинет LaserMax в Архангельске')}
-    <div class="visit-copy"><h2>Как проходит первый визит</h2>
-      <ol class="visit-steps">${steps.map(x => `<li><div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div></li>`).join('')}</ol>
-      ${link('first-visit/', 'Подробнее о подготовке', 'text-link')}
+function directions(city) {
+  const query = encodeURIComponent(`LaserMax, ${city.name}, ${city.address}`);
+  const map = typeof city.map === 'string' && /^https:\/\/(?:yandex\.ru|yandex\.com)\/maps\//u.test(city.map)
+    ? city.map : `https://yandex.ru/maps/?text=${query}`;
+  return `<section class="section branch-contact" id="contacts"><div class="container">
+    ${editorialHead('Как добраться')}
+    <div class="studio-contact"><div><p class="studio-address">${esc(city.name)}, ${esc(city.address)}</p><p>${esc(city.hours)}</p><p><a href="tel:${esc(city.phone)}">${esc(city.phoneLabel)}</a></p></div>
+      <div>${contactLinks(city)}<a class="text-link" href="${esc(map)}" rel="noopener">Маршрут на Яндекс Картах</a></div>
     </div>
   </div></section>`;
 }
@@ -184,9 +269,14 @@ const serviceQuestions = [
   ...questions
 ];
 
-function faq() {
-  return `<section class="section faq-section" id="faq"><div class="container">${head('Частые вопросы')}
-    <div class="faq-list">${serviceQuestions.map(q => `<details><summary>${esc(q.title)}</summary><p>${esc(q.text)}</p></details>`).join('')}</div>
+function faq(city) {
+  const localQuestions = city ? [
+    { title: 'Где находится студия и как она работает?', text: `${city.name}, ${city.address}. ${city.hours}.` },
+    city.consultationFree && { title: 'Можно прийти только на консультацию?', text: 'Да, консультация перед процедурой бесплатная. Можно познакомиться со специалистом, обсудить интересующие зоны и подготовку.' },
+    city.durations && { title: 'Сколько времени заложить на сеанс?', text: `Ориентиры по зонам: подмышки — ${city.durations.underarms} минут, бикини — ${city.durations.bikini} минут, голени — ${city.durations.shins} минут. Если планируете несколько зон или приходите впервые, уточните общую длительность при записи.` },
+  ].filter(Boolean) : [];
+  return `<section class="section faq-section" id="faq"><div class="container">${editorialHead('Частые вопросы')}
+    <div class="faq-list">${[...localQuestions, ...serviceQuestions].map(q => `<details><summary>${esc(q.title)}</summary><p>${esc(q.text)}</p></details>`).join('')}</div>
   </div></section>`;
 }
 
@@ -204,14 +294,14 @@ function journal() {
 routes.push({ path: '', kind: 'home', title: 'LaserMax — студии лазерной эпиляции', description: 'Лазерная эпиляция LaserMax в девяти городах. Цены, подготовка, адреса филиалов и расчёт стоимости визита.', content: `
   <section class="light-hero" aria-labelledby="hero-title">
     <img class="light-hero-photo" src="${imageURL('studio-light.webp')}" srcset="${imageURL('studio-light-sm.webp')} 920w, ${imageURL('studio-light.webp')} 1672w" sizes="(max-width: 430px) 200vw, (max-width: 850px) 125vw, 100vw" width="1672" height="941" fetchpriority="high" alt="Специалист готовит аппарат в кабинете при дневном свете">
-    <div class="container light-hero-content"><div class="light-hero-copy">
+    <div class="container light-hero-content"><div class="light-hero-copy network-hero-copy" data-enter>
       <p class="light-hero-offer">50% на первый сеанс</p>
-      <h1 id="hero-title">Лазерная<br> эпиляция</h1>
-      <p class="light-hero-lead">LaserMax в девяти городах. Выберите зоны и узнайте стоимость визита.</p>
-      <div class="hero-actions"><a class="button light-hero-action" href="#booking">Выбрать зоны</a>${link('prices/', 'Смотреть прайс', 'light-hero-link')}</div>
+      <h1 id="hero-title">Лазерная эпиляция <span class="network-hero-geography">в 9 городах</span></h1>
+      <p class="light-hero-lead">Выберите студию поблизости, познакомьтесь со специалистами и узнайте стоимость визита.</p>
+      <div class="hero-actions"><a class="button light-hero-action" href="#cities">Найти студию</a><a class="light-hero-link" href="#booking">Рассчитать визит</a></div>
     </div><p class="light-hero-caption">Иллюстрация студии</p></div>
   </section>
-  ${quiz()}${citySection()}${firstVisit()}${faq()}${journal()}` });
+  ${networkAbout()}${atlas()}${firstOffer()}${firstVisit()}${quiz()}${faq()}${journal()}` });
 
 routes.push({ path: 'prices/', title: 'Цены на лазерную эпиляцию', description: 'Цены LaserMax за один сеанс по городу, включая зоны и комплексы.', content: `
   ${hero('Цены на лазерную эпиляцию', 'Выберите город, чтобы посмотреть прайс именно вашего филиала. Для нескольких зон можно рассчитать стоимость визита.', '<a class="button button--dark" href="#booking">Рассчитать визит</a>')}
@@ -229,12 +319,12 @@ routes.push({ path: 'cities/', title: 'Студии LaserMax', description: 'Д�
   `${hero('Студии LaserMax', 'Выберите город, чтобы посмотреть фотографии кабинета, специалистов, прайс и контакты.')}<section class="section"><div class="container">${cityGrid()}</div></section>` });
 
 for (const city of cities) {
-  const title = `Лазерная эпиляция в ${city.location}`;
-  routes.push({ path: cityPath(city), city, kind: 'city-page', title, description: `LaserMax в ${city.location}. ${city.address}. Цены за сеанс, специалисты, фотографии и контакты.`, photo: city.gallery[0].file,
-    schema: { '@context':'https://schema.org', '@type':'BeautySalon', name:`LaserMax, ${city.name}`, url:origin+url(cityPath(city)), image:origin+imageURL(city.gallery[0].file), telephone:city.phone, address:{'@type':'PostalAddress',addressLocality:city.name,streetAddress:city.address,addressCountry:'RU'}, openingHours:'Mo-Su 09:00-21:00' },
+  const title = `Лазерная эпиляция ${inCity(city)}`;
+  const photo = city.heroPhoto ?? city.gallery[0];
+  routes.push({ path: cityPath(city), city, kind: 'city-page', title, description: `LaserMax ${inCity(city)}. ${city.address}. Цены за сеанс, специалисты, фотографии и контакты.`, photo: photo.file,
+    schema: { '@context':'https://schema.org', '@type':'BeautySalon', name:`LaserMax, ${city.name}`, url:origin+url(cityPath(city)), image:origin+imageURL(photo.file), telephone:city.phone, address:{'@type':'PostalAddress',addressLocality:city.name,streetAddress:city.address,addressCountry:'RU'}, openingHours:'Mo-Su 09:00-21:00' },
     content: `
-    ${hero(title, `${city.address}. ${city.hours}.`, '<a class="button button--dark" href="#booking">Выбрать зоны</a><a class="button button--light" href="#price-list">Прайс филиала</a>', ['cities/', 'Студии'])}
-    ${studio(city)}${prices(city)}${quiz()}${team(city)}${faq()}
+    ${branchHero(city, title)}${studio(city)}${prices(city)}${team(city)}${firstVisit()}${quiz()}${faq(city)}${directions(city)}
     <section class="section cities-section"><div class="container">${head('Другие студии', '', link('cities/', 'Все города', 'text-link'))}</div></section>` });
 }
 
